@@ -33,7 +33,7 @@
 .orbit-one{width:min(62vw,820px);aspect-ratio:1;animation:orbit-pulse 8s ease-in-out infinite}
 .orbit-two{width:min(76vw,1020px);aspect-ratio:1;animation:orbit-pulse 8s 2s ease-in-out infinite reverse}
 .hero-brand-logo{position:absolute;left:50%;top:40%;width:min(42vw,540px);max-height:48vh;object-fit:contain;transform:translate(-50%,-50%);opacity:0;animation:logo-fade 1.4s .2s ease-out forwards}
-.hero-glint{position:absolute;left:18%;right:18%;top:40%;height:1px;background:linear-gradient(90deg,transparent,rgba(255,234,182,.78),transparent);filter:blur(.3px);transform:scaleX(0);animation:glint-pass 6s 1.2s ease-in-out infinite}
+.hero-glint{display:none}
 .hero-copy-centered{align-self:flex-end;margin:0 auto;text-align:center;max-width:850px;padding-top:47vh}
 .hero-copy-centered>p:not(.eyebrow){margin-left:auto;margin-right:auto}
 .hero-copy-centered .actions{justify-content:center}
@@ -54,7 +54,7 @@
 @keyframes lens-turn{0%,16%{transform:rotate(0deg)}42%,58%{transform:rotate(70deg)}84%,100%{transform:rotate(140deg)}}
 @media(max-width:700px){.hero-logo-wrap{width:min(78vw,460px);top:38%}}
 @media(prefers-reduced-motion:reduce){.hero-logo-wrap{animation:none;opacity:1}.hero-lens i{animation:none}}
-.hero-logo-wrap{top:34%;width:min(34vw,440px)}
+.hero-logo-wrap{top:36%;width:min(34vw,440px)}
 .hero-lens-copy{position:absolute;inset:0;width:100%;height:auto;clip-path:circle(5.8% at 57.5% 36.7%);transform-origin:57.5% 36.7%;animation:real-lens-turn 9s cubic-bezier(.45,.05,.55,.95) infinite}
 .hero-copy-centered{align-self:auto;padding-top:0;position:relative;top:27vh}
 .hero-copy-centered h1{font-size:clamp(2.6rem,4.5vw,4.6rem);line-height:1.02}
@@ -69,4 +69,5 @@
 .hero .specialties{display:none}
 @media(max-width:560px){.hero-copy-centered{bottom:28px;width:calc(100% - 32px)}.hero-copy-centered h1{font-size:clamp(2.25rem,10vw,3.25rem)}.hero-copy-centered>p:not(.eyebrow){font-size:.9rem}.hero-copy-centered .actions{flex-direction:row;flex-wrap:wrap;gap:10px;margin-top:16px}.hero-copy-centered .button{flex:1 1 140px;padding:11px 12px}}
 @media(max-height:760px) and (min-width:701px){.hero-logo-wrap{width:min(28vw,300px);top:28%}.hero-copy-centered{bottom:22px}.hero-copy-centered h1{font-size:clamp(2.15rem,4vw,3.4rem)}.hero-copy-centered>p:not(.eyebrow){font-size:.88rem}.hero-copy-centered .actions{margin-top:13px}.hero-copy-centered .button{padding:10px 16px}}
-@media(max-width:700px){.hero-logo-wrap{width:min(84vw,430px);top:30%}.hero-halo{top:31%;width:96vw}.hero-orbit{top:31%}}
+@media(max-width:700px){.hero-logo-wrap{width:min(84vw,430px);top:32%}.hero-halo{top:33%;width:96vw}.hero-orbit{top:33%}}
+.site-header{-webkit-backdrop-filter:none;backdrop-filter:none}
