@@ -5,6 +5,11 @@
 .shot{display:inline-block;width:100%;height:auto;margin:0 0 18px;text-align:left;background:var(--panel);break-inside:avoid;overflow:hidden}
 .shot img{width:100%;height:auto;object-fit:contain}
 .shot span{display:block;padding:13px 15px 15px;color:var(--paper);font-family:Georgia,'Times New Roman',serif;font-size:1rem;letter-spacing:.025em}
+.gallery-extra[hidden]{display:none}
+.gallery-more-wrap{display:flex;justify-content:center;margin-top:32px}
+.gallery-more{min-width:190px;border:1px solid var(--gold);padding:13px 24px;background:transparent;color:var(--paper);font:700 .75rem Arial,Helvetica,sans-serif;letter-spacing:.14em;text-transform:uppercase;cursor:pointer;transition:background .25s,color .25s,transform .25s}
+.gallery-more:hover{background:var(--gold);color:#111;transform:translateY(-2px)}
+.gallery-more:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
 .team{background:var(--panel)}
 .team-heading{max-width:780px;margin-bottom:60px}
 .team-member{display:grid;grid-template-columns:minmax(320px,.85fr) 1.15fr;gap:clamp(38px,7vw,100px);align-items:center;padding:55px 0;border-top:1px solid var(--line)}
